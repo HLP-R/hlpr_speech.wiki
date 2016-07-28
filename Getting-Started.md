@@ -5,6 +5,7 @@
   - `sudo apt-get install espeak`
   - `sudo apt-get install python-espeak`
   - `sudo apt-get install python-pyaudio`
+  - You can test speak by running this command `espeak -v en "Hello i am espeak"`
 
 2. Install sphinxbase
   1. Download the sphinxbase package from here:
