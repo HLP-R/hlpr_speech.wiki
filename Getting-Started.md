@@ -25,18 +25,18 @@
     - e.g. `ln -s ~/Software/hlpr_speech/ ~/YOUR_WORKSPACE_NAME/src/`
   3. Run `catkin_make` from your workspace folder.
 
-##OPTIONAL - Creating a dictionary for the speech commands
-  1. Add the commands to the kps.txt file
+5.  Creating a dictionary for the speech commands
+  1. The speech_listener and speech_gui have a parameter where you specify a .yaml file containing the mapping between keywords and speech commands. The default is kps.yaml file, or if you make your own .yaml file put it in the hlpr_speech_recognition/data/ directory.
+
+  2. The speech_recognizer makes use of pocketsphinx and needs three files in the hlpr_speech_recognition/data directory.  First is a list of each speech phrase to be recognized in a text file, this is expected to be kps.txt.  If you want to add new commands, add them here and then do step three to create the other files necessary.
   
-  2. Go to the following link and generate the .dic and .lm file. Replace the previous files with the new ones and rename them 6858.dic and 6858.lm respectively.
+  3. Go to the following link and generate the .dic and .lm file. Replace the previous files with the new ones and rename them 6858.dic and 6858.lm respectively.
      - `http://www.speech.cs.cmu.edu/tools/lmtool-new.html`
 
 ##Running speech recognition
-1. To run the publisher node: `rosrun hlpr_speech_recognition speech_recognizer`
+1. Running speech with mic input: `roslaunch hlpr_speech_recognition speech_rec_w_mic.launch`
 
-2. To run the listener node: `rosrun hlpr_speech_recognition speech_listener`
-
-3. To run the speech commands interface (GUI): `rosrun hlpr_speech_recognition speech_gui`
+2. Running speech with gui input: `roslaunch hlpr_speech_recognition speech_rec_w_gui.launch`
 
 ***** `NOTE: Only launch speech_recognizer or speech_gui. Do not launch them at the same time as they have the same functionality`
 
