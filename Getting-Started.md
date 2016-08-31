@@ -11,7 +11,7 @@
   1. Download the sphinxbase package from here:
 [https://sourceforge.net/projects/cmusphinx/files/sphinxbase/5prealpha/](https://sourceforge.net/projects/cmusphinx/files/sphinxbase/5prealpha/)
   2. Set up sphinxbase by following the tutorial [here](https://github.com/cmusphinx/sphinxbase).
-    - You may also choose to clone pocketsphinx and sphinxbase from the github links above instead of downloading them first. 
+    - Do not install from the github source files
 
 3. Install pocketsphinx
   1. Download the pocketsphinx package from here: [https://sourceforge.net/projects/cmusphinx/files/pocketsphinx/5prealpha/](https://sourceforge.net/projects/cmusphinx/files/pocketsphinx/5prealpha/)
